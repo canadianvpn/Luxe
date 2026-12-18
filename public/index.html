@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="application-name" content="LuxeStore">
+<meta name="description" content="Discover premium products at LuxeStore. Shop quality electronics, accessories and everyday essentials with secure checkout and delivery across Bangladesh.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="googlebot" content="index,follow">
+<meta name="google-site-verification" content="gEoR-dTLfUHDCaL7ms29_GOyfBoZMrKebj7C6nlAdss">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://luxe-store-e0mo.onrender.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LuxeStore">
+<meta property="og:title" content="LuxeStore | Premium Online Store">
+<meta property="og:description" content="Discover premium products at LuxeStore. Quality products, secure checkout and delivery across Bangladesh.">
+<meta property="og:url" content="https://luxe-store-e0mo.onrender.com/">
+<meta property="og:locale" content="en_BD">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LuxeStore | Premium Online Store">
+<meta name="twitter:description" content="Discover premium products at LuxeStore. Quality products, secure checkout and delivery across Bangladesh.">
+<title>LuxeStore | Premium Online Store in Bangladesh</title>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"OnlineStore",
+      "@id":"https://luxe-store-e0mo.onrender.com/#store",
+      "name":"LuxeStore",
+      "url":"https://luxe-store-e0mo.onrender.com/",
+      "description":"Premium online store offering quality products with secure checkout and delivery across Bangladesh.",
+      "image":"https://luxe-store-e0mo.onrender.com/favicon.svg",
+      "areaServed":{"@type":"Country","name":"Bangladesh"}
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://luxe-store-e0mo.onrender.com/#website",
+      "url":"https://luxe-store-e0mo.onrender.com/",
+      "name":"LuxeStore",
+      "publisher":{"@id":"https://luxe-store-e0mo.onrender.com/#store"},
+      "inLanguage":"en-BD"
+    }
+  ]
+}
+</script>
+<script>try{var t=localStorage.getItem('luxe_theme');if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='dark';}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=30">
+</head>
+<body>
+<div class="scroll-progress"><span id="scrollBar"></span></div>
+<div class="promo"><span id="promoText"></span></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" onclick="goTop(event)">
+      <span class="brand-mark"><i class="fa-solid fa-cube"></i></span>
+      <span class="brand-name" id="brandName">LuxeStore</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <button onclick="setCat('All');scrollToShop()">Store</button>
+      <button onclick="openTrack()">Track</button>
+      <button onclick="openAccount()">Account</button>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" onclick="toggleSearch()" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="icon-btn wish-nav" onclick="openWishlist()" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="wish-count" id="wishCount">0</span></button>
+      <button class="icon-btn" id="accountBtn" onclick="openAccount()" aria-label="Account"><i class="fa-regular fa-user"></i></button>
+      <button class="icon-btn bag-btn" onclick="openCart()" aria-label="Bag"><i class="fa-solid fa-bag-shopping"></i><span class="bag-count" id="cartCount">0</span></button>
+    </div>
+  </div>
+  <div class="nav-search" id="navSearch">
+    <div class="nav-search-in">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input id="searchInput" type="search" placeholder="Search products" oninput="onSearch(this.value)" autocomplete="off">
+      <button class="search-clear" onclick="clearSearch()" aria-label="Clear"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="search-suggest" id="searchSuggest"></div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-in reveal">
+    <div class="hero-brand" id="heroBrand">LuxeStore</div>
+    <div class="hero-kicker" id="heroKicker">New</div>
+    <h1 id="heroTitle">LuxeStore</h1>
+    <p id="heroSub">Premium products. Thoughtfully designed.</p>
+    <div class="hero-cta">
+      <button class="btn btn-primary" onclick="scrollToShop()">Shop now</button>
+      <button class="link-arrow" onclick="scrollToShop()">Learn more <i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="shop-head reveal">
+      <div class="shop-head-row">
+        <div>
+          <h2>The latest.</h2>
+          <p>Take a look at what’s new right now.</p>
+        </div>
+        <label class="sort-wrap">
+          <span>Sort</span>
+          <select id="sortSelect" class="sort-select" onchange="onSort(this.value)">
+            <option value="featured">Featured</option>
+            <option value="new">Newest</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
+      </div>
+      <p class="shop-count" id="shopCount"></p>
+    </div>
+    <div class="chips-wrap"><div class="chips" id="chips"></div></div>
+    <div class="grid" id="grid"></div>
+    <nav class="pager" id="pager" aria-label="Pagination"></nav>
+    <section class="recent" id="recentSec" style="display:none">
+      <div class="recent-head"><h3>Recently viewed</h3></div>
+      <div class="h-row" id="recentRow"></div>
+    </section>
+  </div>
+</section>
+
+<section class="perks">
+  <div class="wrap">
+    <div class="perks-card reveal">
+      <div class="perk">
+        <span class="perk-ic"><i class="fa-solid fa-truck-fast"></i></span>
+        <div class="perk-tx"><h3>Fast delivery</h3><p>Inside Dhaka &amp; outside — tracked end to end.</p></div>
+      </div>
+      <div class="perk">
+        <span class="perk-ic"><i class="fa-solid fa-shield-halved"></i></span>
+        <div class="perk-tx"><h3>Secure checkout</h3><p>bKash, Nagad, Rocket or Cash on Delivery.</p></div>
+      </div>
+      <div class="perk">
+        <span class="perk-ic"><i class="fa-solid fa-comments"></i></span>
+        <div class="perk-tx"><h3>Chat with us</h3><p>Ask delivery time or order status — we reply fast.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-strip" id="footDelivery"></div>
+    <div class="foot-cols">
+      <div class="foot-col">
+        <h4>Shop</h4>
+        <div id="footCats"></div>
+        <button onclick="setCat('All');scrollToShop()">All products</button>
+      </div>
+      <div class="foot-col">
+        <h4>Orders</h4>
+        <button onclick="openTrack()">Track order</button>
+        <button onclick="openAccount()">My account</button>
+        <button onclick="openWishlist()">Wishlist</button>
+      </div>
+      <div class="foot-col">
+        <h4>Support</h4>
+        <button onclick="openChat()">Chat with us</button>
+        <span>bKash</span>
+        <span>Nagad</span>
+        <span>Rocket</span>
+      </div>
+      <div class="foot-col foot-about">
+        <div class="foot-brand"><span class="brand-mark"><i class="fa-solid fa-cube"></i></span><span id="footBrand">LuxeStore</span></div>
+        <p class="foot-tagline" id="footTagline">Premium products. Delivered with care.</p>
+      </div>
+    </div>
+    <div class="foot-legal-row">
+      <p class="foot-legal">© <span id="year"></span> <span id="footBrand2">LuxeStore</span>. All rights reserved.</p>
+      <div class="foot-legal-actions">
+      </div>
+    </div>
+  </div>
+</footer>
+</main>
+
+
+<button class="chat-fab" id="chatFab" type="button" onclick="openChat()" aria-label="Chat with us">
+  <i class="fa-solid fa-comments"></i>
+  <span class="chat-badge" id="chatBadge">0</span>
+</button>
+
+<div id="productModal" class="overlay" onclick="if(event.target===this)closeProduct()" role="dialog" aria-modal="true">
+  <div class="sheet sheet-product" id="productSheet">
+    <button class="sheet-x" onclick="closeProduct()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="sheet-actions">
+      <button class="round-btn" onclick="shareProduct()" aria-label="Share"><i class="fa-solid fa-arrow-up-from-bracket"></i></button>
+      <button class="round-btn" id="pWish" onclick="toggleWishCurrent()" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+    </div>
+    <div class="gal">
+      <div class="gal-main" id="galleryMain"></div>
+      <button class="gal-btn prev" id="galPrev" onclick="galleryStep(-1)" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="gal-btn next" id="galNext" onclick="galleryStep(1)" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="gal-dots" id="galDots"></div>
+    </div>
+    <div class="gal-thumbs" id="galleryThumbs"></div>
+    <div id="productInfo"></div>
+    <div id="reviewsBox" class="rv"></div>
+  </div>
+</div>
+
+<div id="cartOverlay" class="overlay overlay-drawer" onclick="if(event.target===this)closeCart()">
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head"><h2>Bag</h2><button class="sheet-x static" onclick="closeCart()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+</div>
+
+<div id="wishModal" class="overlay" onclick="if(event.target===this)closeWishlist()">
+  <div class="sheet sheet-wish">
+    <button class="sheet-x" onclick="closeWishlist()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="wish-head"><h2>Wishlist</h2><p>Saved items for later.</p></div>
+    <div id="wishBody" class="wish-body"></div>
+  </div>
+</div>
+
+<div id="chatModal" class="overlay overlay-chat" onclick="if(event.target===this)closeChat()">
+  <aside class="chat-panel" id="chatPanel">
+    <div class="chat-head">
+      <div class="chat-head-info">
+        <span class="chat-avatar"><i class="fa-solid fa-headset"></i></span>
+        <div>
+          <h3>Chat with us</h3>
+          <p>We usually reply within minutes</p>
+        </div>
+      </div>
+      <button class="sheet-x static" onclick="closeChat()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <form class="chat-foot" onsubmit="sendChat(event)">
+      <div class="chat-who" id="chatWho" style="display:none">
+        <input id="chatName" class="chat-name-inp" placeholder="Your name (optional)" maxlength="60" autocomplete="name">
+      </div>
+      <div class="chat-row">
+        <input id="chatInput" class="chat-input" placeholder="Type a message..." maxlength="2000" autocomplete="off">
+        <button type="submit" class="chat-send" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+    </form>
+  </aside>
+</div>
+
+<div id="checkoutModal" class="overlay" onclick="if(event.target===this)closeCheckout()">
+  <div class="sheet sheet-checkout" id="checkoutSheet">
+    <button class="sheet-x" onclick="closeCheckout()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="co-head">
+      <h2 id="coTitle">Checkout</h2>
+      <div class="co-progress"><span id="coBar"></span></div>
+      <div class="co-steps" id="checkoutSteps"><span class="step on">Shipping</span><span class="step">Payment</span><span class="step">Confirm</span></div>
+    </div>
+    <div id="checkoutBody" class="co-body"></div>
+  </div>
+</div>
+
+<div id="authModal" class="overlay" onclick="if(event.target===this)closeAuth()">
+  <div class="sheet sheet-auth" id="authSheet">
+    <button class="sheet-x" onclick="closeAuth()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="auth-brand"><span class="brand-mark"><i class="fa-solid fa-cube"></i></span></div>
+    <h2 id="authTitle">Sign in</h2>
+    <p class="auth-sub" id="authSub">Welcome back to LuxeStore.</p>
+    <div class="seg" id="authSeg">
+      <span class="seg-thumb" id="segThumb"></span>
+      <button id="segLogin" class="on" onclick="openAuth('login')">Sign in</button>
+      <button id="segReg" onclick="openAuth('register')">Create account</button>
+    </div>
+    <div id="authBody" class="auth-body"></div>
+  </div>
+</div>
+
+<div id="ordersModal" class="overlay" onclick="if(event.target===this)closeOrders()">
+  <div class="sheet sheet-orders">
+    <button class="sheet-x" onclick="closeOrders()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="orders-head">
+      <div><h2>Your orders</h2><p>Track and manage your purchases.</p></div>
+      <button class="btn btn-ghost btn-sm" onclick="logout()">Sign out</button>
+    </div>
+    <div id="ordersBody" class="orders-body"></div>
+  </div>
+</div>
+
+<div id="trackModal" class="overlay" onclick="if(event.target===this)closeTrack()">
+  <div class="sheet sheet-track">
+    <button class="sheet-x" onclick="closeTrack()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h2>Track your order</h2>
+    <p class="auth-sub">Enter your order number and the last 4 digits of your phone.</p>
+    <div class="field-row">
+      <label class="field"><span>Order number</span><input id="tr-id" class="inp" inputmode="numeric" placeholder="e.g. 12"></label>
+      <label class="field"><span>Phone last 4 digits</span><input id="tr-phone" class="inp" inputmode="numeric" maxlength="4" placeholder="1234"></label>
+    </div>
+    <button class="btn btn-primary btn-block" id="trBtn" onclick="doTrack(this)">Track order</button>
+    <div id="trackBody"></div>
+  </div>
+</div>
+
+<script src="app.js?v=30"></script>
+</body>
+</html>
